@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structured-extract"
+version = "0.1.0"
+description = "Extract validated Pydantic models from text via an LLM, with a repair loop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sivu Sam" }]
+keywords = ["llm", "structured-output", "pydantic", "extraction", "json", "anthropic", "claude"]
+dependencies = ["pydantic>=2.0"]
+
+[project.optional-dependencies]
+live = ["anthropic>=0.40"]
+
+[tool.setuptools.packages.find]
+include = ["structured_extract*"]
